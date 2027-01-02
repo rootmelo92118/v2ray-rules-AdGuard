@@ -1,0 +1,18 @@
+# Source: https://github.com/v2fly/domain-list-community/blob/master/data/roborock
+! domain: 11
+! full: 0
+! keyword: 0
+! regexp: 0
+
+
+||roborock.cn^
+||roborock.com^
+||roborock.com.ru^
+||roborock.com.tw^
+||roborock.com.ua^
+||roborock.jp^
+||roborock.sg^
+||roborock.tw^
+||rockrobo.cn^
+||rockrobo.com^
+||rockrobo.net^
